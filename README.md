@@ -1,4 +1,4 @@
-![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
+![Python](https://img.shields.io/badge/Python-3.13%2B-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue)
 ![Dependencies](https://img.shields.io/badge/Runtime%20Dependencies-None-brightgreen)
